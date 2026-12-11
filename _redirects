@@ -1,0 +1,6 @@
+# Production Redirects & Canonical Routing for Fora Technologie
+# Redirect non-HTTPS to HTTPS
+http://*   https://:splat   301!
+
+# Fallback to index.html for single-page routing
+/*   /index.html   200
